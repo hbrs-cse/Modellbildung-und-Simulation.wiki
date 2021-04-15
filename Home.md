@@ -11,6 +11,7 @@ Welcome to the Modellbildung-und-Simulation wiki!
  - Numbering starts at `00_` for chapters and exercises.
  - Chapters are ordered in folders in `/content`.
  - Exercises are ordered in the folder with the corresponding topic in `.md` or `.ipynb` files.
+ - Titles of chapters must be titles in the first file within the folder, e.g. `# Interpolation und Approximation` in `05_interp_approx/00_interpolation_Und_approximation.md`. Same goes for titles of sections and subsections, e.g. `Skripte und Funktionen` in `00_einleitung/02_first_steps/02_skripte_und_funktionen.ipynb`.
 
 Also keep in mind the conventions from [JupyterBooks](https://jupyterbook.org/customize/toc.html#automatically-generate-your-toc-yml-file):
  - Each sub-folder must have at least one content file inside it
