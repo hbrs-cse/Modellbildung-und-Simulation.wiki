@@ -6,15 +6,15 @@ Was ist das Ziel? Wo wollen wir hin?
 Schriften & Fonts	
 Farben		
 Einbinden von Eigen- und Fremdmaterial	
-1. Textquellen	
-2. Bilder	
-a. Fremde Bilder	
-b. Eigene Abbildungen und Bilder	
-3. Videos	
+Textquellen	
+Bilder	
+Fremde Bilder	
+Eigene Abbildungen und Bilder	
+Videos	
 Rechtliches zum Einbinden von Fremdmaterial	
 Referenzen innerhalb des Buchs	
 Sprachliche Besonderheiten	
-1. Sprache	
-2. Gendergerechte Sprache	
-3. Abkürzungen	
-4. Schreibkonventionen
+Sprache	
+Gendergerechte Sprache	
+Abkürzungen	
+Schreibkonventionen
