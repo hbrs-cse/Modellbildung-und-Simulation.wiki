@@ -22,6 +22,15 @@ Gendergerechte Sprache	<br>
 Abkürzungen	<br>
 Schreibkonventionen<br>
 
+# Informationen zum Urheberrecht <br>
+
+The Sheet for information concerning copyright can be found [here](https://github.com/joergbrech/Modellbildung-und-Simulation/files/8040574/Informationen.zum.Urheberrecht.pdf).  <br>
+
+# The ONE Spreadsheet to rule <br>
+
+The famous Spreadsheet for the overall overview is [here](https://docs.google.com/spreadsheets/d/1VzA6rIrLjV0GJee_7CQShjTJ-w86xugP6vsIzDmNSGs/edit?usp=sharing). <br>
+
+
 # File-naming conventions
 
  - Numbering starts at `00_` for chapters and exercises.
