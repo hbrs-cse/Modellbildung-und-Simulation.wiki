@@ -1,10 +1,29 @@
 Welcome to the Modellbildung-und-Simulation wiki!
 
-# Schreibkonventionen
+# Style Guide
+The Style Guide for the book can be found here:
 
- - "Differential" mit t statt mit z
- - Punkt als Dezimaltrennzeichen im Fließtext, da es so einheitlich mit dem Matlab-Code ist.
- - Der Leser wird über "Sie" (possessiv "Ihr"), als Einzelperson, angesprochen
+[Style Guide](https://docs.google.com/document/d/1ibEsHCpuHY3PeX_AvFbtcdYTDdpyqhWJ8UoaVL1uRn0/edit?usp=sharing)
+
+Its not finished, but there are some important infos already.
+
+
+Was ist das Ziel? Wo wollen wir hin?
+Schriften & Fonts
+Farben
+Einbinden von Eigen- und Fremdmaterial
+Textquellen
+Bilder
+Fremde Bilder
+Eigene Abbildungen und Bilder
+Videos
+Rechtliches zum Einbinden von Fremdmaterial
+Referenzen innerhalb des Buchs
+Sprachliche Besonderheiten
+Sprache
+Gendergerechte Sprache
+Abkürzungen
+Schreibkonventionen
 
 # File-naming conventions
 
