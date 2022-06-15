@@ -1,6 +1,6 @@
 Welcome to the Modellbildung-und-Simulation wiki!
 
-#Style Guide <br>
+# Style Guide <br>
 The Style Guide for the book can be found here: <br><br>
 [Style Guide](https://docs.google.com/document/d/1ibEsHCpuHY3PeX_AvFbtcdYTDdpyqhWJ8UoaVL1uRn0/edit?usp=sharing) <br><br>
 Its not finished, but there are some important infos already. <br> <br>
