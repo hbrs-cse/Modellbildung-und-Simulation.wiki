@@ -15,57 +15,6 @@ Um ein barrierefreies Lesen der Inhalte für Personen mit Farbfehlsichtigkeiten 
 * Schwarz #000000
 * Grau #808080
 
-# Einbinden von Eigen- und Fremdmaterial
-
-Im Folgenden sollen Guidelines für das Einbinden von Fremdmaterial sowie Eigenmaterial in Form von Texten, Bildern und Videos dargelegt werden.
-
-## Textquellen
-
-Die Angabe von Textquellen erfolgt wie????
-
-## Bilder
-
-Generell soll bei der Verwendung von Bildern und Grafiken auf mögliche Farbfehlsichtigkeiten bei der Ausgestaltung Rücksicht genommen werden.
-
-So ist es beispielsweise ungünstig, mehrere farbige Graphen in einem Diagramm mit einer Legende zu beschriften. Hier sollten besser die Graphen direkt beschriftet werden oder die Graphen nicht durch Farbe unterscheidbar zu machen, sondern bspw. gepunktet oder gestrichelt zu gestalten.
-
-## Fremde Bilder
-
-Die Angabe von Bildquellen erfolgt so: "A glass of wine", [Davide Restivo](https://www.flickr.com/photos/43698630@N00), [[CC BY-SA 2.0]](https://creativecommons.org/licenses/by-sa/2.0/legalcode) via [Flickr](https://www.flickr.com/photos/somemixedstuff/3104965989/)
-
-Also: "Bildtitel", Autor:in/Urheber, [Lizenz] via Quellhomepage
-
-Beim Bildtitel ist der von dem/der Autor:in gewählte Bildtitel zu verwenden.
-
-Der/Die Autor:in/Urheber:in wird namentlich erwähnt und das Profil auf der entsprechenden Plattform im Namen gelinkt.  Die Lizenz wird in eckigen Klammern geschrieben und der Inhalt der Lizenz wird im Namen gelinkt. Hierbei geht es um die Creative Commons Lizenzen. Die Quellhomepage/Plattform, von der das Bild stammt, wird namentlich erwähnt und im Namen der Link zu dem Bild gelinkt. Es ist außerdem darauf zu achten, dass das Urheberrecht beachtet wird. Siehe hierfür [](https://github.com/joergbrech/Modellbildung-und-Simulation/wiki#informationen-zum-urheberrecht-).
-
-## Eigene Abbildungen und Bilder
-
-Abbildungen, auf welche später im Text noch einmal referenziert werden, sollen mit "Abbildung 1" bzw. "Abbildung 1: Titel" beschriftet werden. Im Fließtext kann dann abgekürzt mit "Abb. 1" auf die Abbildung verwiesen werden.
-
-# Videos
-
-Videos von YouTube o.ä. Quellen werden mit folgendem Untertitel angegeben:
-<div style=\"text-align: left;font-size:80%;color:grey\"> - Hinweis: Dieses Video ist von YouTube aus eingebunden und nicht Teil des frei lizenzierten Materials! - </div> <br>
-
-Die Textgröße ist 80% und in Grau, außerdem links eingerückt.
-Das klappt direkt im Jupyter Notebook mit folgendem Code:
-
-```"<div style=\"text-align: left;font-size:80%;color:grey\"> - Hinweis: Dieses Video ist von YouTube aus eingebunden und nicht Teil des frei lizenzierten Materials! - </div> <br>\n",```
-
-# Rechtliches zum Einbinden von Fremdmaterial
-
-Zu diesem Thema gibt es eigens ein Dokument, dass sich mit den lizenzrechtlichen Fragen beschäftigt. Das Dokument ist [hier](https://github.com/joergbrech/Modellbildung-und-Simulation/files/8040574/Informationen.zum.Urheberrecht.pdf) zu finden.
-
-# Referenzen innerhalb des Buchs
-
-Referenzen innerhalb des Buchs sollten folgendermaßen gestaltet werden: 
-Grundsätzlich, in ganzen Sätzen und und mit dem Hinweis "in dem Kapitel XY" o.ä. auf einen anderen Abschnitt referenzieren. Als Code für wird
- 
-``` {ref}`content:references:XY` ```
-
-verwendet. Der Name der Referenz lässt sich dem [One Spreadsheet](https://docs.google.com/spreadsheets/d/1VzA6rIrLjV0GJee_7CQShjTJ-w86xugP6vsIzDmNSGs/edit?usp=sharing) unter der ersten Spalte "Referenz" entnehmen.
-
 # Sprachliche Besonderheiten
 
 ## Sprache
@@ -90,3 +39,15 @@ Andere Begriffe werden zunächst ausgeschrieben mit der Abkürzung in Verbindung
 * Wir schreiben Matlab und nicht MATLAB.
 * Punkt als Dezimaltrennzeichen im Fließtext, damit es einheitlich zum Matlab-Code ist.
 * Der Leser wird über "Sie" (possesiv "Ihr"), als Einzelperson angeschrieben. Sie also immer groß schreiben. 
+
+# File-naming conventions
+
+ - Numbering starts at `00_` for chapters and exercises.
+ - Chapters are ordered in folders in `/content`.
+ - Exercises are ordered in the folder with the corresponding topic in `.md` or `.ipynb` files.
+ - Titles of chapters must be titles in the first file within the folder, e.g. `# Interpolation und Approximation` in `05_interp_approx/00_interpolation_Und_approximation.md`. Same goes for titles of sections and subsections, e.g. `Skripte und Funktionen` in `00_einleitung/02_first_steps/02_skripte_und_funktionen.ipynb`.
+
+Also keep in mind the conventions from [JupyterBooks](https://jupyterbook.org/customize/toc.html#automatically-generate-your-toc-yml-file):
+ - Each sub-folder must have at least one content file inside it
+ - The ordering of files in _toc.yml will depend on the alphanumeric order of the filenames (e.g., folder_01 comes before folder_02, and apage comes before b_page)
+ - If there is a file called index.md in any folder, it will be listed first.
