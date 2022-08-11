@@ -1,9 +1,7 @@
 Welcome to the Modellbildung-und-Simulation wiki!
 
 # Style Guide <br>
-The Style Guide for the book can be found here: <br><br>
-[Style Guide](https://docs.google.com/document/d/1ibEsHCpuHY3PeX_AvFbtcdYTDdpyqhWJ8UoaVL1uRn0/edit?usp=sharing) <br><br>
-Its not finished, but there are some important infos already. For exampel about writing conventions like how we handle abbreviations, the colors we use and references.
+The Style Guide for the book can be found on the next page. It is not finished, but there are some important infos already. For exampel about writing conventions like how we handle abbreviations, the colors we use and references. On the right, you find the menu to browse through the topics.
 
 # Informationen zum Urheberrecht <br>
 
@@ -12,6 +10,7 @@ The Sheet for information concerning copyright can be found [here](https://githu
 # The ONE Spreadsheet to rule <br>
 
 The famous Spreadsheet for the overall overview is [here](https://docs.google.com/spreadsheets/d/1VzA6rIrLjV0GJee_7CQShjTJ-w86xugP6vsIzDmNSGs/edit?usp=sharing). <br>
+
 
 
 # File-naming conventions
