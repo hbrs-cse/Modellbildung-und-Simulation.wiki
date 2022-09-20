@@ -10,6 +10,16 @@ Generell soll bei der Verwendung von Bildern und Grafiken auf mögliche Farbfehl
 
 So ist es beispielsweise ungünstig, mehrere farbige Graphen in einem Diagramm mit einer Legende zu beschriften. Hier sollten besser die Graphen direkt beschriftet werden oder die Graphen nicht durch Farbe unterscheidbar zu machen, sondern bspw. gepunktet oder gestrichelt zu gestalten.
 
+Bilder werden mit dem folgenden Code eingebunden:
+
+````
+```{image} images/image.png
+:alt: Name of image
+:width: 800px
+:align: center
+```
+````
+
 ## Fremde Bilder
 
 Die Angabe von Bildquellen erfolgt so: "A glass of wine", [Davide Restivo](https://www.flickr.com/photos/43698630@N00), [[CC BY-SA 2.0]](https://creativecommons.org/licenses/by-sa/2.0/legalcode) via [Flickr](https://www.flickr.com/photos/somemixedstuff/3104965989/)
