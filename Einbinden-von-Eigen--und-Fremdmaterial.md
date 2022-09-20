@@ -18,6 +18,7 @@ Bilder werden mit dem folgenden Code eingebunden:
 :width: 800px
 :align: center
 ```
+<div style=\"text-align: right\"> Abbildung x: Description of image. </div> <br>
 ````
 
 ## Fremde Bilder
