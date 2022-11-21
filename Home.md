@@ -12,3 +12,12 @@ The Sheet for information concerning copyright can be found [here](https://githu
 # The ONE Spreadsheet to rule <br>
 
 The famous Spreadsheet for the overall overview is [here](https://docs.google.com/spreadsheets/d/1VzA6rIrLjV0GJee_7CQShjTJ-w86xugP6vsIzDmNSGs/edit?usp=sharing). <br>
+
+# Zenodo DOI and releasing new versions <br>
+
+The GitHub releases are automatically linked to zenodo. Please make sure these four points are followed:
+
+* Bump the version in the citation file (e.g. "v1.0.0-alpha")
+* Create a Git Tag with the exact same version string as in the citation file.
+* Navigate to Zenodo, make sure that a new DOI was properly created
+* Update the DOI in README.md and the citation file
