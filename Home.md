@@ -17,7 +17,7 @@ The famous Spreadsheet for the overall overview is [here](https://docs.google.co
 
 The GitHub releases are automatically linked to zenodo. Please make sure these four points are followed:
 
-* Make sure the files `.zenodo.json` AND `CITATION.cff` are up to date.
+* Make sure the file `CITATION.cff` is up to date (including the release date you are aiming at!).
 * Bump the version in the citation file (e.g. "v1.0.0-alpha")
 * Create a Git Tag with the exact same version string as in the citation file.
 * Navigate to Zenodo, make sure that a new DOI was properly created
