@@ -43,7 +43,7 @@ Das klappt direkt im Jupyter Notebook mit folgendem Code:
 
 # Rechtliches zum Einbinden von Fremdmaterial
 
-Zu diesem Thema gibt es eigens ein Dokument, dass sich mit den lizenzrechtlichen Fragen beschäftigt. Das Dokument ist [hier](https://github.com/hbrs-cse/Modellbildung-und-Simulation/files/8040574/Informationen.zum.Urheberrecht.pdf) zu finden.
+Zu diesem Thema gibt es eigens ein Dokument, dass sich mit den lizenzrechtlichen Fragen beschäftigt. Das Dokument steht [hier](https://github.com/hbrs-cse/Modellbildung-und-Simulation/files/8040574/Informationen.zum.Urheberrecht.pdf) zum Download bereit.
 
 Die Angabe von Textquellen erfolgt nach [IEEE Standard](https://libraryguides.vu.edu.au/ieeereferencing/gettingstarted).
 
