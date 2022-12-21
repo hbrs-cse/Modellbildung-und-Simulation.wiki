@@ -7,7 +7,7 @@ The Style Guide for the book can be found on the next page. It is not finished, 
 
 # Informationen zum Urheberrecht <br>
 
-The Sheet for information concerning copyright can be found [here](https://github.com/hbrs-cse/Modellbildung-und-Simulation/files/8040574/Informationen.zum.Urheberrecht.pdf).  <br>
+The Sheet for information concerning copyright can be downloaded [here](https://github.com/hbrs-cse/Modellbildung-und-Simulation/files/8040574/Informationen.zum.Urheberrecht.pdf).  <br>
 
 # The ONE Spreadsheet to rule <br>
 
