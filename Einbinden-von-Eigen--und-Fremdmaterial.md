@@ -1,9 +1,5 @@
 Im Folgenden sollen Guidelines für das Einbinden von Fremdmaterial sowie Eigenmaterial in Form von Texten, Bildern und Videos dargelegt werden.
 
-# Textquellen
-
-Die Angabe von Textquellen erfolgt wie????
-
 # Bilder
 
 Generell soll bei der Verwendung von Bildern und Grafiken auf mögliche Farbfehlsichtigkeiten bei der Ausgestaltung Rücksicht genommen werden.
@@ -47,7 +43,9 @@ Das klappt direkt im Jupyter Notebook mit folgendem Code:
 
 # Rechtliches zum Einbinden von Fremdmaterial
 
-Zu diesem Thema gibt es eigens ein Dokument, dass sich mit den lizenzrechtlichen Fragen beschäftigt. Das Dokument ist [hier](https://github.com/joergbrech/Modellbildung-und-Simulation/files/8040574/Informationen.zum.Urheberrecht.pdf) zu finden.
+Zu diesem Thema gibt es eigens ein Dokument, dass sich mit den lizenzrechtlichen Fragen beschäftigt. Das Dokument ist [hier](https://github.com/hbrs-cse/Modellbildung-und-Simulation/files/8040574/Informationen.zum.Urheberrecht.pdf) zu finden.
+
+Die Angabe von Textquellen erfolgt nach [IEEE Standard](https://libraryguides.vu.edu.au/ieeereferencing/gettingstarted).
 
 # Referenzen innerhalb des Buchs
 
