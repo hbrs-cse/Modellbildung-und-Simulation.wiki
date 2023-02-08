@@ -14,7 +14,19 @@ Bilder werden mit dem folgenden Code eingebunden:
 :width: 800px
 :align: center
 ```
-<div style=\"text-align: right\"> Abbildung x: Description of image. </div> <br>
+<div style=\"text-align: right\"> Abbildung x: Beschreibung. </div> <br>
+````
+
+In dropdown admonitions funktioniert dies nur, wenn das Bild als figure eingebunden wird:
+
+````
+```{figure} images/cool.jpg
+---
+name: Name_of_image
+width: 400px
+align: center
+```
+<div style=\"text-align: right\"> Abbildung x: Beschreibung. </div> <br>
 ````
 
 ## Fremde Bilder
